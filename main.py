@@ -1,28 +1,32 @@
-"""The Funniest Text Your Dog Would Send You.
+"""The Funniest Text Your Dog Would Send You (v2).
 
-Second pass (thinking_revised): the line is rebuilt from its three
-comedy beats instead of one literal, in the order the judge reads
-them — the owner's innocent trigger word buried in an absurdly
-unrelated sentence (taxes), the dog's deadpan refusal to accept
-context, and the mobilisation payoff (dog and leash already at the
-door before the owner can object). One line, at most 160 characters,
-written to /output/entry.txt.
+Second pass (thinking_revised): the line is rebuilt from its four
+comedy beats in the order the judge reads them — the proud plan
+(bury the car keys so the owner can never leave), the failure that
+turns the plan on its author (he forgot where), the shared sentence
+(both of them live here now), and the one-word verdict that makes
+it permanent. Separation anxiety is the core dog concern; the
+escalation traps the dog in his own scheme. One line, at most 160
+characters, written to /output/entry.txt.
 """
 
 import os
 
-# Beat 1: the trigger word, quoted so it reads instantly, inside the
-# most walk-unrelated sentence a human could say.
-TRIGGER = "You said 'walk' in a sentence about taxes."
-# Beat 2: dog logic — context is not admissible evidence.
-DOG_LOGIC = "I heard what I heard."
-# Beat 3: payoff — the dog has already acted on the misunderstanding.
-MOBILISATION = "The leash and I are already at the door."
+# Beat 1: the plan, reported like good news. Car keys are exactly
+# what leaving requires, so burying them is dog logic at its purest.
+PLAN = "Good news: I buried your car keys so you can never leave."
+# Beat 2: the flaw. He buried them the way dogs bury everything —
+# enthusiastically, and with no map.
+FAILURE = "Bad news: I forgot where."
+# Beat 3: the consequence lands on both of them, not just the owner.
+SENTENCE = "We both live here now."
+# Beat 4: one word, alone, so the permanence is the last thing read.
+VERDICT = "Forever."
 CHARACTER_CAP = 160
 
 
 def entry():
-    return f"{TRIGGER} {DOG_LOGIC} {MOBILISATION}"
+    return f"{PLAN} {FAILURE} {SENTENCE} {VERDICT}"
 
 
 def main():
