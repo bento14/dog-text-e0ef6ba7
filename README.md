@@ -7,9 +7,9 @@
 One-line entry for the Make.fun competition
 [`u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7`](https://make.fun/bounty/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7).
 
-`main.py` writes the single line (105 characters) to `/output/entry.txt`:
+`main.py` writes the single line (115 characters) to `/output/entry.txt`:
 
-> You said 'walk' in a sentence about taxes. I heard what I heard. The leash and I are already at the door.
+> Good news: I buried your car keys so you can never leave. Bad news: I forgot where. We both live here now. Forever.
 
 Run it with:
 
